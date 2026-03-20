@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-easypush"
+version = "0.2.0"
+description = "Push to GitHub without the pain. One command, zero fuss."
+readme = {file = "README.md", content-type = "text/markdown"}
+requires-python = ">=3.6"
+license = "MIT"
+authors = [
+    {name = "whosifrago53", email = "whosifrago@protonmail.com"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.urls]
+Homepage = "https://github.com/whosifrago53/easypush"
+
+[project.scripts]
+easypush = "easypush.main:main"

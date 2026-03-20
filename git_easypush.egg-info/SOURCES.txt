@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+easypush/__init__.py
+easypush/main.py
+git_easypush.egg-info/PKG-INFO
+git_easypush.egg-info/SOURCES.txt
+git_easypush.egg-info/dependency_links.txt
+git_easypush.egg-info/entry_points.txt
+git_easypush.egg-info/top_level.txt
